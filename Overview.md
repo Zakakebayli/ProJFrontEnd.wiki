@@ -1,0 +1,3 @@
+This project is a Progressive Web Application (PWA) built using Ionic CLI version 7+ and the Angular framework. The app includes the necessary features and functionality as per the requirements of the course. This includes data binding, routing, and the use of Ionic Native plugins for a seamless mobile and desktop experience.
+
+The app is designed to be fluid, intuitive, and aesthetically appealing, incorporating a range of functionalities such as data persistence, HTTP requests, and external JSON data loading.
